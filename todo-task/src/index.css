@@ -1,0 +1,58 @@
+body{
+  background-color: rgb(72, 109, 146);
+}
+
+.to-do-list{
+  margin-top: 150px;
+  text-align: center;
+}
+
+
+
+
+input{
+  font-size: larger;
+  padding: 9px;
+}
+
+button{
+  font-size: larger;
+  color: white;
+  padding: 10px;
+  border: none;
+}
+
+.add-btn{
+  background-color: rgb(48, 183, 48);
+}
+
+.delete-btn{
+  background-color: rgb(226, 29, 29);
+
+}
+
+ol{
+  padding: 0px;
+}
+
+li{
+  font-size: 2rem;
+  font-weight: bold;
+  padding: 15px;
+  background-color: white;
+  border: 3px solid black;
+  border-radius: 5px;
+  margin-bottom: 15px;
+  display: flex;
+  align-items: center;
+} 
+
+.text{
+  flex: 1;
+}
+
+.input-area{
+  display: flex;
+  justify-content: center;
+  column-gap: 5px;
+}
